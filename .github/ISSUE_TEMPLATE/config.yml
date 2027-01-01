@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "使用求助和讨论 / Questions and discussions"
+    url: https://github.com/ArmadaOS-Freedom/armadaos-freedom/discussions
+    about: "通用问题、使用经验和早期设计讨论。 General questions, tips and early design ideas."

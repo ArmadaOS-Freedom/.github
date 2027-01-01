@@ -1,0 +1,24 @@
+name: "问题反馈 / Bug report"
+description: "报告可复现的问题 / Report a reproducible problem"
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: "版本和环境 / Version and environment"
+      description: "写明项目版本及相关的系统、平台或机型。 Include the project version and the relevant OS, platform or device model."
+    validations:
+      required: true
+
+  - type: textarea
+    id: behavior
+    attributes:
+      label: "复现步骤和结果 / Reproduction and results"
+      description: "写明复现步骤、预期行为和实际结果。 Include reproduction steps, expected behavior and actual results."
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "相关证据 / Relevant evidence"
+      description: "可附相关日志或截图。公开前移除凭据、设备唯一标识和私有路径。 Attach relevant logs or screenshots after removing credentials, device identifiers and private paths."

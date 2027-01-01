@@ -42,6 +42,8 @@
 
 欢迎参与代码开发、设备测试、问题反馈、文档完善和使用经验分享。
 
+提交改动前先读[贡献指南](../CONTRIBUTING.zh-CN.md)。通用求助和早期想法可发到 [ArmadaOS Freedom 讨论区](https://github.com/ArmadaOS-Freedom/armadaos-freedom/discussions)。
+
 反馈问题时，请到对应仓库的 **Issues**，附上设备型号、系统版本、复现步骤及相关日志，帮助我们定位和解决问题。
 
 ### 📬 交流与联系

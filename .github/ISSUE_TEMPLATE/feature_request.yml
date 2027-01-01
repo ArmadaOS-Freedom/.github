@@ -1,0 +1,18 @@
+name: "功能建议 / Feature request"
+description: "提出具体改进 / Suggest a concrete improvement"
+body:
+  - type: textarea
+    id: use-case
+    attributes:
+      label: "使用场景 / Use case"
+      description: "说明谁遇到什么问题，现有流程为何不够用。 Describe the situation, who it affects and what the current workflow misses."
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-result
+    attributes:
+      label: "希望的结果 / Desired result"
+      description: "说明希望改变的行为，以及怎样判断问题解决了。 Describe the desired behavior and how to tell whether it solves the problem."
+    validations:
+      required: true

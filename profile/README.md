@@ -42,6 +42,8 @@ See each device's documentation for installation requirements, available feature
 
 Contributions are welcome: code, device testing, bug reports, documentation improvements, and sharing your experience.
 
+Read the [contribution guide](../CONTRIBUTING.md) before submitting a change. Use [ArmadaOS Freedom Discussions](https://github.com/ArmadaOS-Freedom/armadaos-freedom/discussions) for general questions and early ideas.
+
 To report a problem, open an **Issue** in the relevant repository. Include your device model, system version, steps to reproduce the problem, and relevant logs so we can investigate.
 
 ### 📬 Community and contact
